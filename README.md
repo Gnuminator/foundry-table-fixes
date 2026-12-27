@@ -8,14 +8,15 @@ none of the other module's files are changed.
 
 ### 5e - Resource trackers (`dnd5e-item-resources`)
 
-When someone uses an item that has a resource bar, every connected browser tries to save the bar
-on that character. Players who do not own the character see
+When the uses of an item change, every connected browser tries to save the module's data on
+that character. Players who do not own the character see
 "User NAME lacks permission to update Actor". With this fix only the browser that made the change
 saves it. The bug is [reported upstream](https://github.com/misthero/dnd5e-item-resources/issues/8);
 remove this module once that is fixed.
 
 Not covered: the same module can also write while drawing a character sheet, to tidy its own
-saved data. That could only raise the error for someone who can open a sheet they do not own.
+saved data. That could only raise the error for someone who can open a sheet they do not own, for example a
+player with Observer permission.
 
 ## Install
 
