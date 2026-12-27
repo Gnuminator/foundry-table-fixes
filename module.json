@@ -1,0 +1,19 @@
+{
+  "id": "gnuminator-table-fixes",
+  "title": "Table Fixes",
+  "description": "Small fixes for bugs in other Foundry modules. Each fix only acts when the module it fixes is active.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "relationships": {
+    "systems": [{ "id": "dnd5e", "type": "system" }]
+  },
+  "authors": [{ "name": "Gnuminator" }],
+  "esmodules": ["scripts/main.js"],
+  "url": "https://github.com/Gnuminator/foundry-table-fixes",
+  "manifest": "https://github.com/Gnuminator/foundry-table-fixes/releases/latest/download/module.json",
+  "download": "https://github.com/Gnuminator/foundry-table-fixes/releases/download/v0.1.0/gnuminator-table-fixes.zip",
+  "license": "MIT"
+}

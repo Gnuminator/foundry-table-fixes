@@ -1,0 +1,8 @@
+{
+  "name": "gnuminator-table-fixes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
